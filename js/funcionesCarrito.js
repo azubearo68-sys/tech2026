@@ -53,7 +53,7 @@ export const vaciarCarrito = () => {
 
   actualizarContador([]);
 
-  mostrarMensaje("Carrito vaciado");
+  mostrarMensaje("Carrito vacio");
 };
 
 

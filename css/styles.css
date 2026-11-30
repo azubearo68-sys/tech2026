@@ -75,13 +75,14 @@ h2 {
   padding-bottom: 8px;
 }
 .planta p {
-  font-size: 1rem;
+  font-size: 1.4rem;
+  font-weight: bold;
   color: #555;
   text-align: center;
   margin: 8px 0;
 }/*ESTILO PARA LOS PRECIOS */
 .precio {
-  font-size: 1.1rem;        /* un poco más grande que el texto normal */
+  font-size: 1.6rem;        /* un poco más grande que el texto normal */
   font-weight: bold;        /* en negrita para destacar */
   color: #2E7D32;           /* verde intenso, asociado a naturaleza y positivo */
   background-color: #E8F5E9;/* fondo verde muy claro para resaltar */
@@ -121,9 +122,10 @@ h2 {
 
 /* Botones */
 .btn {
-  padding: 8px 12px;
+  padding: 6px 10px;
+  font-size: 1.3rem;
   border: none;
-  border-radius: 4px;
+  border-radius: 6px;
   cursor: pointer;
 }
 
@@ -155,7 +157,50 @@ footer {
 }
 /*----------------------------------------------------------------------------------------------------------------------------------------*/
               /*contacto*/
+
+
   #contacto {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,.15);
+}
+
+#contacto h1 {
+  color: #7A8D7B;
+  margin-bottom: 20px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+button {
+  background-color: #7A8D7B;
+  color: rgb(159, 237, 222);
+  padding: 12px 20px;
+  border-radius: 8px;
+}  
+#contacto p {
+  color: #333;
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+}
+infocontacto{
+
+}
+ /* #contacto {
   padding: 20px;
   background-color: #f0f0f0;
   border-radius: 8px;
@@ -188,12 +233,12 @@ button {
   color: white;
   padding: 10px;
   border: none;
-  border-radius: 4px;
+  border-radius: 6px;
   cursor: pointer;
 }
 
 button:hover {
-  background-color: #45a049;
+  background-color: #ff9800;*/
 }
     /*  ----------------------------------------------------------------------------------*/
            /* carrito*/
@@ -209,6 +254,12 @@ button:hover {
 #carrito h1 {
   text-align: center;
   color: #333;
+}
+.acciones-carrito {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 20px;
 }
 .card {
   max-width: 300px;
@@ -231,25 +282,4 @@ button:hover {
   flex-wrap: wrap;
   gap: 20px;
   justify-content: center;
-}
-.btn {
-  background: #ffd166;
-  color: #2a1e35;
-  border: none;
-  font-size: 1.6rem;
-  font-weight: bold;
-  padding: 1.6rem;
-  border-radius: 1rem;
-}
-
-.btn-eliminar-carrito {
-  background-color: #96e095;
-  border: 2px solid #6ad21f;
-}
-.btn-vaciar-carrito {
-  background-color: #f7bb2b;
-  color: #1d1a20;
-}
-.btn-vaciar-carrito:hover {
-  background-color: #e0aa24;
 }

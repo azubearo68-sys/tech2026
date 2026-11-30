@@ -27,9 +27,10 @@ const renderizarCarrito = () => {
   }
   const btnPagar = document.createElement("button");
 
-btnPagar.classList.add("btn");
+btnPagar.classList.add("btn","bg-secondary",
+  "text-dark");
 
-btnPagar.textContent = "Pagar";
+btnPagar.textContent = "Ir a Pagar";
 
 btnPagar.addEventListener("click", () => {
   alert("¡Gracias por tu compra!");
@@ -57,7 +58,7 @@ btnPagar.addEventListener("click", () => {
     precio.textContent = `$${producto.precio}`;
 
     const btnEliminar = document.createElement("button");
-    btnEliminar.classList.add("btn", "btn-eliminar-carrito");
+    btnEliminar.classList.add("btn", "bg-secondary","text-dark");
     btnEliminar.textContent = "Eliminar producto";
 
     btnEliminar.addEventListener("click", () => {
@@ -74,7 +75,7 @@ btnPagar.addEventListener("click", () => {
   });
 
   const btnVaciar = document.createElement("button");
-  btnVaciar.classList.add("btn", "btn-vaciar-carrito");
+  btnVaciar.classList.add("btn", "bg-secondary","text-dark");
   btnVaciar.textContent = "Vaciar carrito";
 
   btnVaciar.addEventListener("click", () => {
