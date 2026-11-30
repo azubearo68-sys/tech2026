@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "nombre": "Macetas para suculentas",
+    "descripcion": "Gran variedad de macetas confeccionadas en distintos materiales.",
+    "precio": 10000,
+    "img": "img/muchasmacetas.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "Suculenta",
+    "descripcion": "Planta resistente y fácil de cuidar, perfecta para interiores.",
+    "precio": 15000,
+    "img": "img/plantaazul.jpg"
+  },
+  {
+    "id": 3,
+    "nombre": "Suculenta",
+    "descripcion": "Planta de hermosa estructura y color ideal para regalar.",
+    "precio": 18000,
+    "img": "img/macetaplanta.jpg"
+  },
+  {
+    "id": 4,
+    "nombre": "Suculenta",
+    "descripcion": "Planta resistente y fácil de cuidar, perfecta para interiores.",
+    "precio": 18000,
+    "img": "img/suculentamaceta.jpg"
+  }
+]
