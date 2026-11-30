@@ -11,7 +11,11 @@ body{
   background-color: #F4F0EA;
   font-family: "Poppins", sans-serif;
   font-size: 1.6rem;
+<<<<<<< HEAD
   color: #242223;
+=======
+  color: #fff7fb;
+>>>>>>> 6fb87e48ef339ca878fe9b2f925ce64f50ef4685
   display: flex;
   flex-direction: column;
   min-height: 100vh;
@@ -192,14 +196,24 @@ button {
   padding: 12px 20px;
   border-radius: 8px;
 }  
+<<<<<<< HEAD
 #contacto p infocontacto {
+=======
+#contacto p {
+>>>>>>> 6fb87e48ef339ca878fe9b2f925ce64f50ef4685
   color: #333;
   font-size: 1.4rem;
   margin-bottom: 20px;
 }
+<<<<<<< HEAD
 
 
 
+=======
+infocontacto{
+
+}
+>>>>>>> 6fb87e48ef339ca878fe9b2f925ce64f50ef4685
  /* #contacto {
   padding: 20px;
   background-color: #f0f0f0;
@@ -239,21 +253,35 @@ button {
 
 button:hover {
   background-color: #ff9800;*/
+<<<<<<< HEAD
 
+=======
+}
+>>>>>>> 6fb87e48ef339ca878fe9b2f925ce64f50ef4685
     /*  ----------------------------------------------------------------------------------*/
            /* carrito*/
           /* -------------------------------------------------------*/
 
  #carrito{
   padding: 20px;
+<<<<<<< HEAD
   background-color: #aff5cd;
+=======
+  background-color: #f0f0f0;
+>>>>>>> 6fb87e48ef339ca878fe9b2f925ce64f50ef4685
   border-radius: 8px;
   margin: 20px;
  }
  
+<<<<<<< HEAD
 .h1 {
   text-align: center;
   color: #8d1414;
+=======
+#carrito h1 {
+  text-align: center;
+  color: #333;
+>>>>>>> 6fb87e48ef339ca878fe9b2f925ce64f50ef4685
 }
 .acciones-carrito {
   display: flex;
