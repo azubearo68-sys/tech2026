@@ -5,12 +5,13 @@ import { agregarAlCarrito } from "./funcionesCarrito.js";
 const renderizarProductos = () => {
   const contenedor = document.getElementById("contenedor-tarjeta");
 
-  fetch("data/producto.json")
-    .then((response) => response.json())
-    .then((data) => {
-      data.forEach((producto) => {
+  fetch("../data/producto.json")
+  .then((response) => response.json())
+  .then((data) => {
+    data.forEach((producto) => {
+
         // creamos los articles y sus contenidos
-        const tarjeta = document.createElement("article");
+       const tarjeta = document.createElement("article");
         tarjeta.classList.add("planta");
 
         const img = document.createElement("img");
