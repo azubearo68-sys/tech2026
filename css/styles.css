@@ -16,7 +16,8 @@ body{
   flex-direction: column;
   min-height: 100vh;
 
-}/* === HEADER === */
+}
+/* === HEADER === */
 header {
   display: grid; /* usamos grid para organizar logo | título | nav */
   grid-template-columns: 150px 1fr 200px; /* logo fijo | título flexible | nav fijo */
@@ -192,93 +193,17 @@ button {
   padding: 12px 20px;
   border-radius: 8px;
 }  
-<<<<<<< HEAD
-#contacto p infocontacto {
-=======
 #contacto p {
->>>>>>> 6fb87e48ef339ca878fe9b2f925ce64f50ef4685
   color: #333;
   font-size: 1.4rem;
   margin-bottom: 20px;
 }
-<<<<<<< HEAD
-
-
-
-=======
-infocontacto{
-
-}
->>>>>>> 6fb87e48ef339ca878fe9b2f925ce64f50ef4685
- /* #contacto {
-  padding: 20px;
-  background-color: #f0f0f0;
-  border-radius: 8px;
-  margin: 20px;
-}
-
-#contacto , h1 {
-  text-align: center;
-  color: #333;
-}
-
-form {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-label {
-  font-weight: bold;
-}
-
-input, textarea {
-  padding: 8px;
-  border: 1px solid #ccc;
-  border-radius: 4px;
-}
-
-button {
-  background-color: #4CAF50;
-  color: white;
-  padding: 10px;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-}
-
-button:hover {
-  background-color: #ff9800;*/
-<<<<<<< HEAD
-
-=======
-}
->>>>>>> 6fb87e48ef339ca878fe9b2f925ce64f50ef4685
+ 
     /*  ----------------------------------------------------------------------------------*/
            /* carrito*/
           /* -------------------------------------------------------*/
 
- #carrito{
-  padding: 20px;
-<<<<<<< HEAD
-  background-color: #aff5cd;
-=======
-  background-color: #f0f0f0;
->>>>>>> 6fb87e48ef339ca878fe9b2f925ce64f50ef4685
-  border-radius: 8px;
-  margin: 20px;
- }
- 
-<<<<<<< HEAD
-.h1 {
-  text-align: center;
-  color: #8d1414;
-=======
-#carrito h1 {
-  text-align: center;
-  color: #333;
->>>>>>> 6fb87e48ef339ca878fe9b2f925ce64f50ef4685
-}
+
 .acciones-carrito {
   display: flex;
   gap: 10px;
